@@ -10,7 +10,7 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
     - [Candles](https://github.com/the-realest-stu/Rustic/wiki/Candles)
     - [Chain](https://github.com/the-realest-stu/Rustic/wiki/Chain)
     - [Ropes](https://github.com/the-realest-stu/Rustic/wiki/Rope)
-    - Chandelier Rings
+    - [Chandelier Rings](https://github.com/the-realest-stu/Rustic/wiki/Chandelier-Ring)
     - Clay Walls
     - Painted Wood
     - Lanterns
