@@ -10,4 +10,4 @@ CraftTweaker support is available so that modpack makers can add and remove reci
 To use an evaporation basin, place it in the world. Then, insert fluid into it by right-clicking the block with a filled bucket. Remove fluid by right-clicking the block with an empty bucket, or by shift-right-clicking the basin with an empty hand. Crafting will occur automatically over time. Fluid in the basin evaporates at a rate of 1mb/tick, or 0.02 buckets/second. Once enough fluid has evaporated to form a valid recipe, the output will appear in the basin, assuming there is space in the basin's inventory. Items can be extracted by right-clicking the basin with an empty hand.
 
 ## Recipes ##
-+ Ironberry Juice -> Tiny Pile of Iron Dust
++ [Ironberry Juice](https://github.com/the-realest-stu/Rustic/wiki/Ironberries) -> [Tiny Pile of Iron Dust](https://github.com/the-realest-stu/Rustic/wiki/Materials)
