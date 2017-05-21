@@ -25,7 +25,7 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
     - [Liquid Barrels](https://github.com/the-realest-stu/Rustic/wiki/Liquid-Barrels)
 + [Improved Armor HUD](https://github.com/the-realest-stu/Rustic/wiki/Armor-HUD)
 + Crafting
-    - Crushing Tub
+    - [Crushing Tub](https://github.com/the-realest-stu/Rustic/wiki/Crushing-Tub)
     - Evaporating Basin
 + Farming
     - [Bees](https://github.com/the-realest-stu/Rustic/wiki/Bees)
