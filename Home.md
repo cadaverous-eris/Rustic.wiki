@@ -3,6 +3,9 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
 
 ***
 
+## Downloads ##
+All versions can be found on [curseforge](https://minecraft.curseforge.com/projects/rustic)
+
 ## Features ##
 + [Materials](https://github.com/the-realest-stu/Rustic/wiki/Materials)
 + Decorations
