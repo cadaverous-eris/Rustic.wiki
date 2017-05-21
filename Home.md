@@ -15,7 +15,7 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
     - [Painted Wood](https://github.com/the-realest-stu/Rustic/wiki/Painted-Wood)
     - [Iron Lattice](https://github.com/the-realest-stu/Rustic/wiki/Iron-Lattice)
     - [Lanterns](https://github.com/the-realest-stu/Rustic/wiki/Lanterns)
-    - Gargoyles
+    - [Gargoyles](https://github.com/the-realest-stu/Rustic/wiki/Gargoyles)
     - Tables
     - Chairs
 + Storage
