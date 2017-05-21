@@ -1,4 +1,5 @@
 Crushing Tubs can be made with any wooden planks, any wooden slabs, and iron. They are used to crush solids into liquids. They can hold up to one stack of items, and up to eight buckets of liquid.  
+All recipes should be visible in JEI.  
 CraftTweaker support is available so that modpack makers can add and remove recipes.
 
 ![](http://i.imgur.com/ArHWhtF.png)
