@@ -1,6 +1,6 @@
 Alchemy is the process of brewing elixers in condensers.  
 All recipes should be visible in JEI.  
-CraftTweaker support is included so modpack makers can add or remove alchemy recipes.
+[CraftTweaker support](https://github.com/the-realest-stu/Rustic/wiki/CraftTweaker-Support) is included so modpack makers can add or remove alchemy recipes.
 
 ***
 
