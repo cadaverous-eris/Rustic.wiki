@@ -11,4 +11,4 @@ Wildberry bushes naturally multiply under certain condition. They must be fully 
 Wildberries can be eaten, but they are not very filling. However, they can be eaten faster than normal foods, and they grow very quickly. Wildberries can also be [crushed](https://github.com/the-realest-stu/Rustic/wiki/Crushing-Tub) into wildberry juice.
 
 ## Wildberry Juice ##
-Bottled Wildberry juice can be drank, filling a small amount of hunger and saturation with a chance of providing a regeneration buff, and a smaller chance of inflicting the poison debuff. Wildberry juice can also be brewed into wildberry wine.
+Bottled Wildberry juice can be drank, filling a small amount of hunger and saturation with a chance of providing a regeneration buff, and a smaller chance of inflicting the poison debuff. Wildberry juice can also be [brewed](https://github.com/the-realest-stu/Rustic/wiki/Brewing) into wildberry wine.
