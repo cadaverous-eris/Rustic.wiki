@@ -1,4 +1,4 @@
-Bees can be found in beehives throughout the world, and can be used to produce honeycomb. Honeycomb can be smelted into beeswax, used in [alchemy](https://github.com/the-realest-stu/Rustic/wiki/Alchemy) to make Elixers of Regeneration, or [crushed](https://github.com/the-realest-stu/Rustic/wiki/Crushing-Tub) into honey.
+Bees can be found in beehives throughout the world, and can be used to produce honeycomb. Honeycomb can be smelted into beeswax, used in [alchemy](https://github.com/the-realest-stu/Rustic/wiki/Alchemy) to make Elixers of Regeneration, or [crushed](https://github.com/the-realest-stu/Rustic/wiki/Crushing-Tub) into honey, which can be drank or [brewed](https://github.com/the-realest-stu/Rustic/wiki/Brewing) into mead.
 
 ***
 
