@@ -33,7 +33,7 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
     - [Fertile Soil](https://github.com/the-realest-stu/Rustic/wiki/Fertile-Soil)
     - [Crop Stakes](https://github.com/the-realest-stu/Rustic/wiki/Crop-Stakes)
     - [Olives](https://github.com/the-realest-stu/Rustic/wiki/Olives)
-    - Ironberries
+    - [Ironberries](https://github.com/the-realest-stu/Rustic/wiki/Ironberries)
     - Tomatoes
     - Chili Peppers
     - Apple Trees
