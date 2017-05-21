@@ -11,7 +11,7 @@ There are a few items in Rustic which are used solely as crafting ingredients, a
     - Obtained by crafting nine tiny piles of iron dust together.
     - Can be smelted into an iron ingot.
 + Tiny Pile of Iron Dust
-    - Obtained by [evaporating](https://github.com/the-realest-stu/Rustic/wiki/Evaporating-Basin) ironberry juice.
+    - Obtained by [evaporating](https://github.com/the-realest-stu/Rustic/wiki/Evaporating-Basin) [ironberry juice](https://github.com/the-realest-stu/Rustic/wiki/Ironberries).
     - Can be crafted into iron dust.
     - Can be smelted into an iron nugget.
 
