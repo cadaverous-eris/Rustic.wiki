@@ -7,7 +7,7 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
 + [Bees](https://github.com/the-realest-stu/Rustic/wiki/Bees)
 + Decorations
     - [Slate](https://github.com/the-realest-stu/Rustic/wiki/Slate)
-    - Stone Pillars
+    - [Stone Pillars](https://github.com/the-realest-stu/Rustic/wiki/Stone-Pillars)
     - [Candles](https://github.com/the-realest-stu/Rustic/wiki/Candles)
     - Chains
     - Ropes
