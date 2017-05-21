@@ -1,4 +1,4 @@
-Bees can be found in beehives throughout the world, and can be used to produce honeycomb. Honeycomb can be processed into either honey or beeswax, both of which have other uses in the mod.
+Bees can be found in beehives throughout the world, and can be used to produce honeycomb. Honeycomb can be smelted into beeswax or [crushed](https://github.com/the-realest-stu/Rustic/wiki/Crushing-Tub) into honey, both of which have other uses in the mod.
 
 ***
 
