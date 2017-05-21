@@ -1,0 +1,32 @@
+Rustic now includes CraftTweaker Integration so that modpack makers can add and remove recipes for my custom crafting systems.
+
+***
+
+## Crushing Tub Recipes ##
+To add recipes, use  
+    `mods.rustic.CrushingTub.addRecipe(output, byproduct, input);`  
+where _output_ is a fluidstack, and _byproduct_ and _input_ are both itemstacks. _byproduct_ can be `null`.  
+To remove recipes, use  
+    `mods.rustic.CrushingTub.removeRecipe(output, input);`  
+where _output_ is a fluidstack, and _input_ is an itemstack.
+
+## Evaporating Basin Recipes ##
+To add recipes, use  
+    `mods.rustic.EvaporatingBasin.addRecipe(output, input);`  
+where _output_ is an itemstack, and _input_ is a fluidstack.  
+To remove recipes, use  
+    `mods.rustic.EvaporatingBasin.removeRecipe(output);`  
+where _output_ is a fluidstack.
+
+## Alchemy Recipes ##
+To add simple alchemy recipes (2 ingredients or fewer, no modifier), use  
+    `mods.rustic.Condenser.addRecipe(output, input1, input2);`  
+where _output_, _input1_, and _input2_ are all itemstacks.  
+To add advanced alchemy recipes (3 ingredients or fewer, optional modifier), use  
+    `mods.rustic.Condenser.addRecipe(output, mod, itemstack[] inputs);`  
+where _output_, _mod_, and all the elements in the input array are itemstacks. _mod_ can be null, and _inputs_ can be 1-3 elements in length.  
+To remove recipes, use  
+    `mods.rustic.Condenser.removeRecipe(output);`  
+where _output_ is an itemstack.
+
+Note: JEI acts kinda weird when you add custom alchemy recipes. Be warned.
