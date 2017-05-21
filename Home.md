@@ -42,6 +42,7 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
     - Herbs
 + Alchemy
 + Brewing
++ CraftTweaker Support
 
 ***
 
