@@ -10,4 +10,4 @@ Grape Vines are grown with grape seeds on farmland or [fertile soil](https://git
 Grapes can be eaten, and they take half as long to eat as normal foods. Grapes can also be [crushed](https://github.com/the-realest-stu/Rustic/wiki/Crushing-Tub) into Grape Juice.
 
 ## Grape Juice ##
-Bottled Grape Juice can be drank, or brewed into wine.
+Bottled Grape Juice can be drank, or [brewed](https://github.com/the-realest-stu/Rustic/wiki/Brewing) into wine.
