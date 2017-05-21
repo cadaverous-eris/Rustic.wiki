@@ -19,7 +19,7 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
     - [Tables](https://github.com/the-realest-stu/Rustic/wiki/Tables)
     - [Chairs](https://github.com/the-realest-stu/Rustic/wiki/Chairs)
 + Storage
-    - Cabinets
+    - [Cabinets](https://github.com/the-realest-stu/Rustic/wiki/Cabinets)
     - Pots
     - Barrels
     - Liquid Barrels
