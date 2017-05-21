@@ -30,7 +30,7 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
     - [Evaporating Basin](https://github.com/the-realest-stu/Rustic/wiki/Evaporating-Basin)
 + Farming
     - [Bees](https://github.com/the-realest-stu/Rustic/wiki/Bees)
-    - Fertile Soil
+    - [Fertile Soil](https://github.com/the-realest-stu/Rustic/wiki/Fertile-Soil)
     - Crop Stakes
     - Olives
     - Ironberries
