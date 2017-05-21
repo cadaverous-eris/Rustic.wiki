@@ -11,10 +11,10 @@ To use a crushing tub, place it in the world. Then, insert items into it by righ
 Some crushing tub recipes produce both fluid and items. If a recipe has an item byproduct, then the item will appear as an entity in the world above the tub when crushing occurs.
 
 ## Recipes ##
-+ Olives -> Olive Oil
-+ Ironberries -> Ironberry Juice
++ [Olives](https://github.com/the-realest-stu/Rustic/wiki/Olives) -> [Olive Oil](https://github.com/the-realest-stu/Rustic/wiki/Olives)
++ [Ironberries](https://github.com/the-realest-stu/Rustic/wiki/Ironberries) -> [Ironberry Juice](https://github.com/the-realest-stu/Rustic/wiki/Ironberries)
 + Sugar Canes -> Water + 2 Sugar
-+ Wildberries -> Wildberry Juice
-+ Grapes -> Grape Juice
-+ Apples -> Apple Juice + Apple Seeds
-+ [Honeycomb](https://github.com/the-realest-stu/Rustic/wiki/Bees) -> Honey
++ [Wildberries](https://github.com/the-realest-stu/Rustic/wiki/Wildberries) -> [Wildberry Juice](https://github.com/the-realest-stu/Rustic/wiki/Wildberries)
++ [Grapes](https://github.com/the-realest-stu/Rustic/wiki/Grapes) -> [Grape Juice](https://github.com/the-realest-stu/Rustic/wiki/Grapes)
++ Apples -> Apple Juice + [Apple Seeds](https://github.com/the-realest-stu/Rustic/wiki/Apple-Trees)
++ [Honeycomb](https://github.com/the-realest-stu/Rustic/wiki/Bees) -> [Honey](https://github.com/the-realest-stu/Rustic/wiki/Bees)
