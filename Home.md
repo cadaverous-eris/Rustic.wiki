@@ -37,7 +37,7 @@ Rustic is a mod that adds many medieval-themed features to Minecraft.
     - [Tomatoes](https://github.com/the-realest-stu/Rustic/wiki/Tomatoes)
     - [Chili Peppers](https://github.com/the-realest-stu/Rustic/wiki/Chili-Peppers)
     - [Apple Trees](https://github.com/the-realest-stu/Rustic/wiki/Apple-Trees)
-    - Grapes
+    - [Grapes](https://github.com/the-realest-stu/Rustic/wiki/Grapes)
     - [Wildberries](https://github.com/the-realest-stu/Rustic/wiki/Wildberries)
     - Herbs
 + Alchemy
