@@ -1,0 +1,50 @@
+# Rustic #
+Rustic is a mod that adds many medieval-themed features to Minecraft.
+
+***
+
+## Features ##
++ Bees
++ Decorations
+    - Slate
+    - Stone Pillars
+    - Candles
+    - Chains
+    - Ropes
+    - Chandelier Rings
+    - Clay Walls
+    - Painted Wood
+    - Lanterns
+    - Gargoyles
+    - Tables
+    - Chairs
++ Storage
+    - Cabinets
+    - Pots
+    - Barrels
+    - Liquid Barrels
++ Improved Armor HUD
++ Crafting
+    - Crushing Tub
+    - Evaporating Basin
++ Farming
+    - Fertile Soil
+    - Crop Stakes
+    - Olives
+    - Ironberries
+    - Tomatoes
+    - Chili Peppers
+    - Apple Trees
+    - Grapes
+    - Wildberries
+    - Herbs
++ Alchemy
++ Brewing
+
+***
+
+## Bug Reporting ##
+If you find any bugs, please report them [here](https://github.com/the-realest-stu/Rustic/issues).
+
+## Feature Suggestions ##
+If you have a suggestion for something I should add or change about the mod, create an issue [here](https://github.com/the-realest-stu/Rustic/issues). There is no guarantee that your ideas will be implemented, but I whether I decide to add your ideas or not, I will try to respond to the issue and explain my decision.
