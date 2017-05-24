@@ -17,7 +17,7 @@ Advanced Alchemy is performed in an advanced condenser. In order to operate, an 
 The tank on the right side of the GUI is for water. The tank can be filled or emptied by right-clicking the block with buckets in hand, or by shift-right-clicking the block with an empty hand to void all contained fluid. The slot on the bottom middle of the GUI is for any fuel item that works in a furnace. The slot on the top right of the GUI is for glass bottles. The large slot below that is the output slot, where finished elixers appear. The slot on the top middle of the GUI is for modifiers. The three slots on the left of the GUI are for ingredients. Brewing is done by putting valid ingredients into the ingredient slots, optionally putting a valid modifier into the modifier slot, and supplying the advanced condenser with enough fuel, water, and bottles to brew.
 
 ## Elixers ##
-Elixers are like potions, but they are stackable up to 64. They also cannot currently be turned into splash potions, lingering potions, or tipped arrows.
+Elixers are like potions, but they are stackable up to 16. They also cannot currently be turned into splash potions, lingering potions, or tipped arrows.
 ### Types ###
 + Elixer of Instant Health
 + Elixer of Regeneration
