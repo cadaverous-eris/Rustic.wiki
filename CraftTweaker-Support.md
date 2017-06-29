@@ -1,5 +1,7 @@
 Rustic now includes CraftTweaker Integration so that modpack makers can add and remove recipes for my custom crafting systems.
 
+**AS OF 1.12, CRAFTTWEAKER SUPPORT IS TEMPORARILY UNAVAILABLE!**
+
 ***
 
 ## Crushing Tub Recipes ##
