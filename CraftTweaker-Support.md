@@ -21,6 +21,10 @@ To remove recipes, use
 where _output_ is a fluidstack.
 
 ## Alchemy Recipes ##
+As of version 0.3.12, in order to use elixir itemstacks with custom effects in your scripts, you need to use the new format for elixirs. The format is:
+
+    {ElixirEffects:[{Effect:"[effect registry name]", Duration:[insert duration here], Amplifier:[insert amplifier here]}]}
+
 To add simple alchemy recipes (2 ingredients or fewer, no modifier), use  
     `mods.rustic.Condenser.addRecipe(output, input1, input2);`  
 where _output_, _input1_, and _input2_ are all itemstacks.  
