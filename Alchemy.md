@@ -1,6 +1,6 @@
-Alchemy is the process of brewing elixers in condensers.  
+Alchemy is the process of brewing elixirs in condensers.  
 All recipes should be visible in JEI.  
-[CraftTweaker support](https://github.com/the-realest-stu/Rustic/wiki/CraftTweaker-Support) is included so modpack makers can add or remove alchemy recipes.
+In the 1.11 versions of the mod, [CraftTweaker support](https://github.com/the-realest-stu/Rustic/wiki/CraftTweaker-Support) is included so modpack makers can add or remove alchemy recipes.
 
 ***
 
@@ -16,21 +16,21 @@ Advanced Alchemy is performed in an advanced condenser. In order to operate, an 
 ![](http://i.imgur.com/fs6I8Q1.png)  
 The tank on the right side of the GUI is for water. The tank can be filled or emptied by right-clicking the block with buckets in hand, or by shift-right-clicking the block with an empty hand to void all contained fluid. The slot on the bottom middle of the GUI is for any fuel item that works in a furnace. The slot on the top right of the GUI is for glass bottles. The large slot below that is the output slot, where finished elixers appear. The slot on the top middle of the GUI is for modifiers. The three slots on the left of the GUI are for ingredients. Brewing is done by putting valid ingredients into the ingredient slots, optionally putting a valid modifier into the modifier slot, and supplying the advanced condenser with enough fuel, water, and bottles to brew.
 
-## Elixers ##
-Elixers are like potions, but they are stackable up to 16. They also cannot currently be turned into splash potions, lingering potions, or tipped arrows.
+## Elixirs ##
+Elixirs are like potions, but they are stackable up to 16. They also cannot currently be turned into splash potions, lingering potions, or tipped arrows.
 ### Types ###
-+ Elixer of Instant Health
-+ Elixer of Regeneration
-+ Elixer of Wither
-+ Elixer of Night Vision
-+ Elixer of Speed
-+ Elixer of Fire Resistance
-+ Elixer of Health Boost
-+ Elixer of Haste
-+ Elixer of Strength
-+ Elixer of Iron Skin
-+ Elixer of Feather
-+ Elixer of Blazing Trail
++ Elixir of Instant Health
++ Elixir of Regeneration
++ Elixir of Wither
++ Elixir of Night Vision
++ Elixir of Speed
++ Elixir of Fire Resistance
++ Elixir of Health Boost
++ Elixir of Haste
++ Elixir of Strength
++ Elixir of Iron Skin
++ Elixir of Feather
++ Elixir of Blazing Trail
 
 ## Special Effects ##
 + Iron Skin
