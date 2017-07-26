@@ -1,6 +1,6 @@
 Crushing Tubs can be made with any wooden planks, any wooden slabs, and iron. They are used to crush solids into liquids. They can hold up to one stack of items, and up to eight buckets of liquid.  
 All recipes should be visible in JEI.  
-[CraftTweaker support](https://github.com/the-realest-stu/Rustic/wiki/CraftTweaker-Support) is available so that modpack makers can add and remove recipes.
+In the 1.11.2 versions of the mod, [CraftTweaker support](https://github.com/the-realest-stu/Rustic/wiki/CraftTweaker-Support) is available so that modpack makers can add and remove recipes.
 
 ![](http://i.imgur.com/ArHWhtF.png)
 
