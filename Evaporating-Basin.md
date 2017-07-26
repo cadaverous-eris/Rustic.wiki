@@ -1,6 +1,6 @@
 Evaporating Basins can be made with hardened clay. They are used to extract items from fluids through evaporation. They can hold up to one stack of items, and up to six buckets of liquid.  
 All recipes should be visible in JEI.  
-[CraftTweaker support](https://github.com/the-realest-stu/Rustic/wiki/CraftTweaker-Support) is available so that modpack makers can add and remove recipes.
+In the 1.11.2 versions of the mod, [CraftTweaker support](https://github.com/the-realest-stu/Rustic/wiki/CraftTweaker-Support) is available so that modpack makers can add and remove recipes.
 
 ![](http://i.imgur.com/PkQaXfY.png)
 
