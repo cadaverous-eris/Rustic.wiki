@@ -1,7 +1,5 @@
 Rustic now includes CraftTweaker Integration so that modpack makers can add and remove recipes for my custom crafting systems.
 
-**AS OF 1.12, CRAFTTWEAKER SUPPORT IS TEMPORARILY UNAVAILABLE!**
-
 ***
 
 ## Crushing Tub Recipes ##
@@ -34,5 +32,3 @@ where _output_, _mod_, and all the elements in the input array are itemstacks. _
 To remove recipes, use  
     `mods.rustic.Condenser.removeRecipe(output);`  
 where _output_ is an itemstack.
-
-Note: JEI acts kinda weird when you add custom alchemy recipes. Be warned.
