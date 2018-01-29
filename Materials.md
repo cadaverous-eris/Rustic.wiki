@@ -11,5 +11,5 @@ There are a few items in Rustic which are used solely as crafting ingredients, a
     - Obtained by [evaporating](https://github.com/the-realest-stu/Rustic/wiki/Evaporating-Basin) [ironberry juice](https://github.com/the-realest-stu/Rustic/wiki/Ironberries).
     - Can be smelted into an iron nugget.
 
-![](http://i.imgur.com/Foxvj4W.png)
+![](https://i.imgur.com/LMpu4So.png)
     
