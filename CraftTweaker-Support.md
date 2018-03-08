@@ -32,3 +32,21 @@ where _output_, _mod_, and all the elements in the input array are itemstacks. _
 To remove recipes, use  
     `mods.rustic.Condenser.removeRecipe(output);`  
 where _output_ is an itemstack.
+
+## Examples of Recipe Additions ##
+#### Crushing Tub ####
+`
+mods.rustic.CrushingTub.addRecipe(<liquid:water> * 125, null, <minecraft:melon> * 1);
+`
+#### Drying Basin ####
+`
+mods.rustic.EvaporatingBasin.addRecipe(<minecraft:sugar> * 1, <liquid:oliveoil> * 750);
+`
+#### Alchemy ####
+```
+val slownessElixir = <rustic:elixir>.withTag({ElixirEffects: [{Effect: "minecraft:slowness", Duration: 1800, Amplifier: 0}]});
+val slownessExtendedElixir = <rustic:elixir>.withTag({ElixirEffects: [{Effect: "minecraft:slowness", Duration: 4800, Amplifier: 0}]});
+
+mods.rustic.Condenser.addRecipe(slownessElixir, <minecraft:web>, <minecraft:vine>);
+mods.rustic.Condenser.addRecipe(slownessExtendedElixir, <rustic:horsetail>, [<minecraft:web>, <minecraft:vine>]);
+```
