@@ -35,13 +35,13 @@ where _output_ is an itemstack.
 
 ## Examples of Recipe Additions ##
 #### Crushing Tub ####
-`
+```
 mods.rustic.CrushingTub.addRecipe(<liquid:water> * 125, null, <minecraft:melon> * 1);
-`
+```
 #### Drying Basin ####
-`
+```
 mods.rustic.EvaporatingBasin.addRecipe(<minecraft:sugar> * 1, <liquid:oliveoil> * 750);
-`
+```
 #### Alchemy ####
 ```
 val slownessElixir = <rustic:elixir>.withTag({ElixirEffects: [{Effect: "minecraft:slowness", Duration: 1800, Amplifier: 0}]});
