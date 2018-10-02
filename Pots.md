@@ -1,3 +1,5 @@
-Pots can be made with hardened clay. They can hold as many items as a chest (27). Upon placement, pots receive a random texture. This texture persists through saves, and other players in multiplayer will see the same texture as you do. There are currently 6 different variants available.
+Pots can be made with hardened clay. They can hold as many items as a chest (27).
+
+Pots come in many different designs. You can select which design a pot will have by sneaking while moving the mouse wheel with a pot in hand.
 
 ![](http://i.imgur.com/hq5BnmA.png)
