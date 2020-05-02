@@ -27,8 +27,8 @@ To add simple alchemy recipes (2 ingredients or fewer, no modifier), use
     `mods.rustic.Condenser.addRecipe(output, input1, input2);`  
 where _output_, _input1_, and _input2_ are all itemstacks.  
 To add advanced alchemy recipes (3 ingredients or fewer, optional modifier), use  
-    `mods.rustic.Condenser.addRecipe(output, mod, itemstack[] inputs);`  
-where _output_, _mod_, and all the elements in the input array are itemstacks. _mod_ can be null, and _inputs_ can be 1-3 elements in length.  
+    `mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modidifier);`  
+where _output_, _modifier_, and all the elements in the input array are itemstacks. _modifier_ can be null, and _inputs_ can be 1-3 elements in length.  
 To remove recipes, use  
     `mods.rustic.Condenser.removeRecipe(output);`  
 where _output_ is an itemstack.
