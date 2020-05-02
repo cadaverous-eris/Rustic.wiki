@@ -38,7 +38,7 @@ To add advanced alchemy recipes (3 ingredients or fewer, optional modifier), use
 
     `mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modifier, bottle, fluid, time);`
 
-where _output_, _modifier_, _bottle_ and all the elements in the input array are IIngredients, _fluid_ is an ILiquidStack, and time is an integer. _inputs_ can be 1-3 elements in length. _modifier_ defaults to null, _bottle_ defaults to the vanilla glass bottle, _fluid_ defaults to 125 millibuckets of water, and _time_ defaults to 400 ticks.  
+where _output_ is an IItemStack, _modifier_, _bottle_ and all the elements in the input array are IIngredients, _fluid_ is an ILiquidStack, and time is an integer. _inputs_ can be 1-3 elements in length. _modifier_ defaults to null, _bottle_ defaults to the vanilla glass bottle, _fluid_ defaults to 125 millibuckets of water, and _time_ defaults to 400 ticks.  
 To remove recipes, use  
     `mods.rustic.Condenser.removeRecipe(output);`  
 where _output_ is an itemstack.
