@@ -48,5 +48,5 @@ val slownessElixir = <rustic:elixir>.withTag({ElixirEffects: [{Effect: "minecraf
 val slownessExtendedElixir = <rustic:elixir>.withTag({ElixirEffects: [{Effect: "minecraft:slowness", Duration: 4800, Amplifier: 0}]});
 
 mods.rustic.Condenser.addRecipe(slownessElixir, <minecraft:web>, <minecraft:vine>);
-mods.rustic.Condenser.addRecipe(slownessExtendedElixir, <rustic:horsetail>, [<minecraft:web>, <minecraft:vine>]);
+mods.rustic.Condenser.addRecipe(slownessExtendedElixir, [<minecraft:web>, <minecraft:vine>], <rustic:horsetail>);
 ```
