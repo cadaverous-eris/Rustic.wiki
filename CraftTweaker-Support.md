@@ -23,25 +23,54 @@ As of version 0.3.12, in order to use elixir itemstacks with custom effects in y
 
     {ElixirEffects:[{Effect:"[effect registry name]", Duration:[insert duration here], Amplifier:[insert amplifier here]}]}
 
-To add simple alchemy recipes (2 ingredients or fewer, no modifier), use  
-    `mods.rustic.Condenser.addRecipe(output, input1, input2);`  
-where _output_, _input1_, and _input2_ are all itemstacks.  
-To add advanced alchemy recipes (3 ingredients or fewer, optional modifier), use any of 
+Alchemy recipes are divided in *simple* recipe and *advanced* recipe. A simple recipe can be performed in the standard condenser, while an advanced recipe requires the advanced condenser.
 
-    `mods.rustic.Condenser.addRecipe(output, itemstack[] inputs);`
+In all the following methods, a recipe is *simple* if it has two ingredients or less and no modifier.
+>If you wish to force a 2-ingredient modifier-less recipe to require the advanced condenser, you can add a first ingredients as `null` to have a 3-ingredients recipe, where one ingredient is ignored.
 
-    `mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modifier);`
+To add simple alchemy recipes (2 ingredients or fewer, no modifier), you can use the simple method:
+```
+mods.rustic.Condenser.addRecipe(IItemStack output, IIngredient input1, IIngredient input2);
+```
+where:
++ `output` is the output of the recipe
++ `input1` is the first input
++ `input2` is the second input
 
-    `mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modifier, bottle);`
+Recipes added that way automatically fulfill the simple recipe criteria, though you have less control.
 
-    `mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modifier, bottle, fluid);`
+> Before version 1.1.3, the inputs must be `IItemStack`
+> In version 1.1.3, full `IIngredient` support was added
 
-    `mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modifier, bottle, fluid, time);`
+For more control over the modifier, bottle, the cooking time and the fluid required, the full method is:
+> This method is only available on version 1.1.3+
+```
+ mods.rustic.Condenser.addRecipe(IItemStack output, IIngredients[] inputs, @optional IIngredient modifier, @option IIngredient bottle,@optional ILiquidStack fluid, @optional int time);
+```
+where
++ `output` is the recipe output
++ `inputs` is an array of at most 3 inputs
++ `modifier` is the modifier required, can be `null` or left-out (in which case it's `null`)
++ `bottle` is the bottle required in the bottle slot. If `null`or left-out, it defaults to a vanilla glass bottle. (*WARNING*: do not use items that can be used as fuel in a furnace as bottles, otherwise the recipe cannot be automated. See the Alchemy page for details)
++ `fluid` is the fluid and amount to consume. If `null`or left out, it defaults to 125mb of water (that is, `<liquid:water> * 125` in CrT syntax)
++ `time` is the time in ticks that the recipe takes to complete, defaults to 400 if left out.
 
-where _output_ is an IItemStack, _modifier_, _bottle_ and all the elements in the input array are IIngredients, _fluid_ is an ILiquidStack, and time is an integer. _inputs_ can be 1-3 elements in length. _modifier_ defaults to null, _bottle_ defaults to the vanilla glass bottle, _fluid_ defaults to 125 millibuckets of water, and _time_ defaults to 400 ticks.  
-To remove recipes, use  
-    `mods.rustic.Condenser.removeRecipe(output);`  
-where _output_ is an itemstack.
+All optional parameter can be left out, but cannot be skipped. You can use `null` to leave an optional parameter (but not `time`) to its default.
+
+In short, you can use the method like so:
+```
+mods.rustic.Condenser.addRecipe(output, itemstack[] inputs);
+mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modifier);
+mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modifier, bottle);
+mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modifier, bottle, fluid);
+mods.rustic.Condenser.addRecipe(output, itemstack[] inputs, modifier, bottle, fluid, time);
+```
+
+To remove recipes, use
+```
+mods.rustic.Condenser.removeRecipe(IItemStack output);
+```
+where _output_ is the output for which to remove recipes.
 
 ## Examples of Recipe Additions ##
 #### Crushing Tub ####
