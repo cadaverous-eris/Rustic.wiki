@@ -8,11 +8,14 @@ To add recipes, use
 where _output_ is a fluidstack, and _byproduct_ and _input_ are both itemstacks. _byproduct_ can be `null`.  
 To remove recipes, use  
     `mods.rustic.CrushingTub.removeRecipe(output, input);`  
-where _output_ is a fluidstack, and _input_ is an itemstack.
+where _output_ is a fluidstack, and _input_ is an itemstack, and _time_ is the number of ticks it takes for the input to evaporate.
 
 ## Evaporating Basin Recipes ##
-To add recipes, use  
-    `mods.rustic.EvaporatingBasin.addRecipe(output, input);`  
+To add recipes, use either of the following methods:
+```
+mods.rustic.EvaporatingBasin.addRecipe(output, input);
+mods.rustic.EvaporatingBasin.addRecipe(output, input, time);
+```
 where _output_ is an itemstack, and _input_ is a fluidstack.  
 To remove recipes, use  
     `mods.rustic.EvaporatingBasin.removeRecipe(output);`  
@@ -51,11 +54,11 @@ where
 + `output` is the recipe output
 + `inputs` is an array of at most 3 inputs
 + `modifier` is the modifier required, can be `null` or left-out (in which case it's `null`)
-+ `bottle` is the bottle required in the bottle slot. If `null`or left-out, it defaults to a vanilla glass bottle. (*WARNING*: do not use items that can be used as fuel in a furnace as bottles, otherwise the recipe cannot be automated. See the Alchemy page for details)
++ `bottle` is the bottle required in the bottle slot. If left out, it defaults to a vanilla glass bottle. If `null`, no bottle is required. (*WARNING*: do not use items that can be used as fuel in a furnace as bottles, otherwise the recipe cannot be automated. See the Alchemy page for details)
 + `fluid` is the fluid and amount to consume. If `null`or left out, it defaults to 125mb of water (that is, `<liquid:water> * 125` in CrT syntax)
 + `time` is the time in ticks that the recipe takes to complete, defaults to 400 if left out.
 
-All optional parameter can be left out, but cannot be skipped. You can use `null` to leave an optional parameter (but not `time`) to its default.
+All optional parameters can be left out, but cannot be skipped. You can use `null` to leave an optional parameter (but not `time`, see also `bottle`) to its default.
 
 In short, you can use the method like so:
 ```
