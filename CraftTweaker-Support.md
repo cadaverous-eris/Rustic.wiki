@@ -6,9 +6,13 @@ Rustic now includes CraftTweaker Integration so that modpack makers can add and 
 To add recipes, use  
     `mods.rustic.CrushingTub.addRecipe(output, byproduct, input);`  
 where _output_ is a fluidstack, and _byproduct_ and _input_ are both itemstacks. _byproduct_ can be `null`.  
-To remove recipes, use  
-    `mods.rustic.CrushingTub.removeRecipe(output, input);`  
-where _output_ is a fluidstack, and _input_ is an itemstack, and _time_ is the number of ticks it takes for the input to evaporate.
+To remove recipes, use any of the following methods:
+```
+mods.rustic.CrushingTub.removeRecipe(output, input);
+mods.rustic.CrushingTub.removeRecipe(output);
+mods.rustic.CrushingTub.removeRecipe(input);
+```  
+where _output_ is a fluidstack, and _input_ is an itemstack.
 
 ## Evaporating Basin Recipes ##
 To add recipes, use either of the following methods:
@@ -16,10 +20,13 @@ To add recipes, use either of the following methods:
 mods.rustic.EvaporatingBasin.addRecipe(output, input);
 mods.rustic.EvaporatingBasin.addRecipe(output, input, time);
 ```
-where _output_ is an itemstack, and _input_ is a fluidstack.  
-To remove recipes, use  
-    `mods.rustic.EvaporatingBasin.removeRecipe(output);`  
-where _output_ is a fluidstack.
+where _output_ is an itemstack, and _input_ is a fluidstack, and _time_ is the number of ticks it takes for the input to evaporate.  
+To remove recipes, use either of the following methods:
+```
+mods.rustic.EvaporatingBasin.removeRecipe(output);
+mods.rustic.EvaporatingBasin.removeRecipe(input);
+```  
+where _output_ is a fluidstack, and _input_ is a fluidstack.
 
 ## Alchemy Recipes ##
 As of version 0.3.12, in order to use elixir itemstacks with custom effects in your scripts, you need to use the new format for elixirs. The format is:
